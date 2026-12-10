@@ -1,0 +1,34 @@
+﻿LEIA-ME
+
+Attack on Titan 3 — Tradução PT-BR · versão 1.0
+RNR traduções e desenvolvimento
+
+
+O QUE ESTA TRADUÇÃO FAZ
+Coloca Attack on Titan 3 em português do Brasil, com revisão editorial: menus, legendas, história, conversas, enciclopédia, tutoriais e missões. As imagens com texto (placas de nome, avisos, capturas dos tutoriais e créditos) e o rótulo do vídeo de tutorial também foram refeitos em português.
+Ficam como na versão oficial em espanhol: os textos de licença, os títulos das músicas e os nomes da equipe nos créditos.
+
+
+COMO JOGAR EM PORTUGUÊS
+A tradução ocupa o lugar do idioma espanhol. Nas opções do jogo, em Idioma, escolha "Español (España)". Com a tradução instalada, essa opção passa a aparecer como "Português (Brasil)".
+
+
+REQUISITOS
+  • Attack on Titan 3 para PC instalado (cópia original).
+  • Cerca de 100 MB livres no disco do jogo, para a cópia de segurança dos arquivos originais.
+  • O jogo precisa estar fechado para instalar ou desinstalar.
+
+
+INSTALAÇÃO
+O instalador procura a pasta do jogo sozinho. Se não achar, indique a pasta que tem o arquivo AOT3.exe.
+Antes de mudar qualquer arquivo, ele confere se é a versão esperada do jogo e guarda uma cópia dos originais na pasta RNR_Traducao_PTBR, dentro da pasta do jogo. Os arquivos traduzidos são gerados no seu computador a partir dos originais.
+Se aparecer o aviso de versão diferente: o jogo foi atualizado ou outro mod já mudou esses arquivos. Restaure os arquivos originais (na Steam: Propriedades > Arquivos instalados > Verificar integridade dos arquivos) e rode o instalador de novo. Se o jogo foi atualizado, procure uma versão nova da tradução.
+
+
+DESINSTALAÇÃO
+Use "Desinstalar a tradução" no menu Iniciar (pasta RNR traduções e desenvolvimento) ou em Configurações > Aplicativos > Aplicativos instalados. O desinstalador devolve os arquivos originais do jogo e apaga a cópia de segurança.
+
+
+CRÉDITOS
+Tradução, revisão, adaptação, edição de imagens e instalador: RNR traduções e desenvolvimento.
+Distribuição gratuita. Venda proibida.

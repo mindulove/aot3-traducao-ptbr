@@ -1,0 +1,37 @@
+﻿AVISOS LEGAIS E TERMOS DE USO
+
+Attack on Titan 3 — Tradução para o português do Brasil
+RNR traduções e desenvolvimento · versão 1.0
+
+
+1. PROJETO DE FÃS, NÃO OFICIAL
+Esta tradução é um trabalho de fãs, feito sem fins lucrativos. Ela não é oficial e não tem ligação, autorização ou apoio da KOEI TECMO GAMES, da Omega Force, da Kodansha, de Hajime Isayama ou de qualquer outro titular dos direitos de Attack on Titan (Shingeki no Kyojin). O jogo, seus nomes, personagens, marcas e imagens pertencem aos respectivos titulares.
+
+
+2. GRATUITA: VENDA PROIBIDA
+A tradução é distribuída de graça. É proibido vendê-la, alugá-la, cobrar pelo download ou pela instalação, ou incluí-la em pacotes, repacks, mídias, assinaturas ou serviços pagos de qualquer tipo.
+Se você pagou por esta tradução, foi enganado. Peça seu dinheiro de volta e denuncie quem cobrou.
+
+
+3. CRÉDITOS E INTEGRIDADE DO TRABALHO
+O texto traduzido, as imagens refeitas e este instalador são trabalho da RNR traduções e desenvolvimento.
+Você pode compartilhar este instalador, sem alterações e de graça, desde que mantenha os créditos.
+Não é permitido, sem autorização por escrito da RNR traduções e desenvolvimento:
+  • alterar, extrair, reaproveitar ou redistribuir o texto, as imagens ou os arquivos desta tradução, no todo ou em parte;
+  • publicar versões modificadas desta tradução, inclusive versões revisadas, reescritas ou geradas com inteligência artificial ou outras ferramentas automáticas a partir dela;
+  • apresentar esta tradução, ou trabalho derivado dela, como obra própria ou de outra pessoa;
+  • remover, esconder ou trocar os créditos.
+
+
+4. REQUISITOS
+A tradução exige uma cópia original de Attack on Titan 3 para PC, já instalada. Ela não contém o jogo nem substitui a compra dele. Apoie quem fez o jogo.
+
+
+5. SEM GARANTIAS
+A tradução é fornecida no estado em que se encontra, sem garantia de nenhum tipo, e você a usa por sua conta e risco. O instalador confere a versão dos arquivos, guarda uma cópia dos originais e permite desinstalar a qualquer momento. Mesmo assim, a RNR traduções e desenvolvimento não se responsabiliza por perda de dados ou de progresso, nem por problemas causados por atualizações do jogo ou por outros mods.
+
+
+6. ATUALIZAÇÕES DO JOGO
+Se o jogo for atualizado, os arquivos traduzidos podem ser substituídos ou deixar de funcionar. Nesse caso, desinstale a tradução e procure uma versão nova.
+
+Ao escolher "Eu aceito o acordo", você declara que leu e concorda com estes termos.
