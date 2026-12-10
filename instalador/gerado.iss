@@ -1,0 +1,6 @@
+﻿#define VERSAO "1.0"
+#define VERSAO_NUM "1.0.0.0"
+#define HPATCHZ "..\terceiros\hdiffpatch\windows64\hpatchz.exe"
+#define FUNDOS "arte\final\fundo_0596.png,arte\final\fundo_0796.png,arte\final\fundo_0994.png,arte\final\fundo_1272.png,arte\final\fundo_1630.png"
+#define LATERAIS "arte\final\lateral_202.png,arte\final\lateral_269.png,arte\final\lateral_336.png,arte\final\lateral_430.png,arte\final\lateral_534.png"
+#define SELOS "arte\final\selo_058.png,arte\final\selo_077.png,arte\final\selo_097.png,arte\final\selo_124.png,arte\final\selo_159.png"
