@@ -1,0 +1,51 @@
+﻿LEIA-ME
+
+Attack on Titan 3 — Tradução PT-BR · versão 1.0 (instalação manual)
+RNR traduções e desenvolvimento
+
+Tradução de fãs, não oficial e gratuita, sem ligação com a KOEI TECMO GAMES. Só para a versão de PC (Steam).
+
+
+O QUE ESTA TRADUÇÃO FAZ
+Coloca Attack on Titan 3 em português do Brasil, com revisão editorial: menus, legendas, história, conversas, enciclopédia, tutoriais e missões. As imagens com texto (placas de nome, avisos, capturas dos tutoriais e créditos) e o rótulo do vídeo de tutorial também foram refeitos em português.
+Ficam como na versão oficial em espanhol: os textos de licença, os títulos das músicas e os nomes da equipe nos créditos.
+A tradução ocupa o lugar do idioma espanhol: enquanto ela estiver instalada, o espanhol não fica disponível no jogo. Os outros idiomas não mudam.
+Este pacote não traz os arquivos originais do jogo. Ele traz só patches (as diferenças, que incluem os textos, as imagens e o trecho de vídeo refeitos pela tradução); os arquivos traduzidos são gerados no seu computador a partir dos seus arquivos originais.
+
+
+REQUISITOS
+  • Attack on Titan 3 original da Steam, versão de PC, instalado.
+  • Windows 10 ou 11 de 64 bits.
+  • Cerca de 200 MB livres no disco do jogo (cópia de segurança dos originais e troca dos arquivos) e 100 MB no disco do Windows (arquivos temporários).
+  • O jogo precisa estar fechado para instalar ou desinstalar.
+
+
+COMO INSTALAR
+  1. Extraia TODO o zip para uma pasta qualquer (não rode de dentro do zip).
+  2. Feche o jogo.
+  3. Dê dois cliques em INSTALAR.bat.
+  4. O script procura a pasta do jogo sozinho. Quando achar, ele pergunta "Instalar a tradução nessa pasta?": digite a letra S e aperte Enter. Se ele não achar o jogo, cole o caminho da pasta que tem o arquivo AOT3.exe e aperte Enter (na Steam: botão direito no jogo > Gerenciar > Explorar arquivos locais).
+  5. Espere a mensagem "Tradução instalada!".
+  6. Abra o jogo. Na tela de título, entre em Language e escolha "Español (España)". Com a tradução instalada, essa opção aparece como "Português (Brasil)".
+
+Se o Windows mostrar um aviso ao abrir o .bat, clique em "Mais informações" > "Executar assim mesmo".
+O Windows ou o antivírus também pode perguntar pelo hpatchz.exe: é o programa de código aberto (HDiffPatch, licença MIT) que aplica os patches. Ele vem neste pacote e só é usado durante a instalação.
+Se o script disser que não conseguiu gravar, clique com o botão direito no INSTALAR.bat e escolha "Executar como administrador".
+
+
+O QUE O SCRIPT FAZ
+Antes de mudar qualquer arquivo, ele confere (por SHA-256) se os 5 arquivos do jogo são a versão esperada, gera os arquivos traduzidos em uma pasta temporária, confere o resultado e guarda uma cópia dos originais em RNR_Traducao_PTBR\backup, dentro da pasta do jogo. Só depois substitui.
+Arquivos alterados: asset\archive\data1.arc, asset\archive\data4.arc, asset\fdata\release\esES\0xd4e2f726.fdata, asset\fdata\release\root.SLE_Texture.esES.lang e asset\mr\TutorialMovie_Combat_92_1.webm.
+Se aparecer o aviso de versão diferente: o jogo foi atualizado ou outro mod já mudou esses arquivos. Na Steam, use Propriedades > Arquivos instalados > Verificar integridade dos arquivos e rode o INSTALAR.bat de novo. Se o jogo foi atualizado, procure uma versão nova da tradução.
+
+
+COMO DESINSTALAR
+Feche o jogo e dê dois cliques em DESINSTALAR.bat. Quando ele perguntar "Remover a tradução dessa pasta?", digite a letra S e aperte Enter. Ele devolve os arquivos originais, confere cada um e apaga a cópia de segurança.
+Se o jogo foi atualizado depois da tradução, o script não troca os arquivos novos do jogo pelos originais antigos: ele avisa e mantém a cópia de segurança. Nesse caso, use na Steam Propriedades > Arquivos instalados > Verificar integridade dos arquivos; depois disso, a pasta RNR_Traducao_PTBR pode ser apagada à mão.
+Esta versão manual é compatível com a versão com instalador: as duas usam a mesma pasta de cópia de segurança.
+
+
+CRÉDITOS
+Tradução, revisão, adaptação, edição de imagens e scripts: RNR traduções e desenvolvimento.
+Os patches são aplicados com o HDiffPatch (hpatchz.exe), de HouSisong, sob licença MIT. Veja "LICENCA HDiffPatch.txt".
+Distribuição gratuita. Venda proibida. Leia "AVISOS LEGAIS.txt".
