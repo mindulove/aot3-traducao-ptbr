@@ -8,16 +8,18 @@ Este repositório existe para dar transparência: aqui está **tudo o que o inst
 
 ## Downloads
 
-| Arquivo | Link | SHA-256 |
+| Arquivo | Onde baixar | SHA-256 |
 |---|---|---|
-| `AOT3_Traducao_PTBR_RNR_v1.0.exe` (instalador) | [Google Drive](https://drive.google.com/open?id=191eXwM5kcNgn4uW686kwfVlBFXn0dz4W) | `78df50f804df888acc7c2f6b5bae545841df5f7b8a49644a23265c786c8f4028` |
-| `AOT3_Traducao_PTBR_RNR_v1.0_manual.zip` (sem instalador) | [Google Drive](https://drive.google.com/open?id=1Zw0h5bplONTb8p1O-mnomuWaUv9E0aSB) | `b63ebd48ee33bb5fab043076493704b265c3c947cd3caa1369fb09194e0693ea` |
+| `AOT3_Traducao_PTBR_RNR_v1.0_copia_e_cola.zip` (sem programa: é só copiar e colar) | [Nexus Mods](https://www.nexusmods.com/attackontitan3/mods/7?tab=files) | `e87959abd36f5233c62c3cbb3a7450914fbfd102a26f37c6866e95df49886ad1` |
+| `AOT3_Traducao_PTBR_RNR_v1.0.exe` (instalador) | link na descrição da [página do Nexus](https://www.nexusmods.com/attackontitan3/mods/7) | `78df50f804df888acc7c2f6b5bae545841df5f7b8a49644a23265c786c8f4028` |
 
 O link do instalador traz um .zip; o SHA-256 acima é o do .exe que vem dentro dele.
 
 Para conferir no PowerShell: `Get-FileHash .\AOT3_Traducao_PTBR_RNR_v1.0.exe`
 
 Vídeo de instalação (1 minuto): https://youtu.be/vYTBBqWC5Tk
+
+Canal no YouTube (novas versões e próximas traduções): https://www.youtube.com/@irmaoscaramelogames
 
 ## Como a tradução foi feita
 
