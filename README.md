@@ -1,5 +1,7 @@
 # Attack on Titan 3 — Tradução PT-BR (fã, não oficial)
 
+> **Este repositório mostra o código da versão 1.0.** A versão atual, 1.2, está no Nexus: https://www.nexusmods.com/attackontitan3/mods/7
+
 Tradução de fã para o português do Brasil de **Attack on Titan 3 / A.O.T. 3** (PC, Steam). Gratuita, sem ligação com a KOEI TECMO. Venda proibida.
 
 Este repositório existe para dar transparência: aqui está **tudo o que o instalador faz**, em texto que qualquer pessoa pode ler, e o necessário para compilar o instalador você mesmo.
